@@ -1917,9 +1917,12 @@ body.menu-open{overflow:hidden}
   outline-offset: 3px;
 }
 
-.international-enquiry-link svg {
+.international-section .international-enquiry-link svg {
+  display: block;
+  flex: 0 0 1.8rem;
   width: 1.8rem;
   height: 1.8rem;
+  margin: 0;
 }
 
 .international-travel-illustration {
@@ -1981,11 +1984,31 @@ body.menu-open{overflow:hidden}
     font-size: 1.45rem;
   }
 
-  .international-enquiry-link {
-    width: 100%;
-    justify-content: center;
-    text-align: center;
-  }
+  .international-section .international-enquiry-link {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: auto;
+  max-width: 100%;
+  min-height: 5.2rem;
+  margin-top: 2.5rem;
+  padding: 1.4rem 2.4rem;
+  border: 0;
+  border-radius: .6rem;
+  background: #0f766e;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 5px 16px rgba(15,118,110,.2);
+  transition: background .2s ease, transform .2s ease;
+}
 
   .international-travel-illustration {
     margin-top: 2rem;
