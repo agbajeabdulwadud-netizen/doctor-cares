@@ -312,15 +312,37 @@
     gap: .35rem;
   }
 
-  .nav-list .nav-link {
+    .nav-list .nav-link {
     display: flex;
     justify-content: flex-start;
     width: 100%;
     min-height: 4.8rem;
     padding: 1.2rem 1.3rem;
+    border-radius: .8rem;
+    color: #0b192c;
     font-size: 1.5rem;
+    font-weight: 650;
     text-align: left;
     white-space: normal;
+    text-decoration: none;
+    transition: color 180ms ease, background-color 180ms ease;
+  }
+
+  .nav-list .nav-link:hover,
+  .nav-list .nav-link:focus-visible,
+  .nav-list .nav-link.active-link {
+    color: #0f766e;
+    background: #edf7f5;
+  }
+
+  .nav-list .nav-link:active {
+    color: #ffffff;
+    background: #0f766e;
+  }
+
+  .nav-list .nav-link:focus-visible {
+    outline: 2px solid #0f766e;
+    outline-offset: 2px;
   }
 
   .nav-cta-btn { display: none; }
