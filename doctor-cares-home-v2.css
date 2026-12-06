@@ -1,0 +1,29 @@
+/* Doctor Cares homepage — Phase 2 */
+.quick-access-section { position: relative; z-index: 3; margin-top: -2.6rem; }
+.quick-access-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.6rem; }
+.quick-access-grid .qa-card { min-height: 18rem; padding: 2.5rem; }
+.quick-access-grid .qa-card:focus-visible { outline-offset: 4px; }
+.home-directory-section { background: #fff; }
+.home-directory-layout, .home-knowledge-layout { display: flex; align-items: center; justify-content: space-between; gap: 4rem; }
+.home-directory-layout > div, .home-knowledge-layout > div { max-width: 72rem; }
+.home-directory-layout .section-heading, .home-knowledge-layout .section-heading { margin: 1.4rem 0; }
+.home-directory-layout .section-sub, .home-knowledge-layout .section-sub { max-width: 65rem; margin-bottom: 0; }
+.home-knowledge-layout .btn, .home-directory-layout .btn { flex: 0 0 auto; }
+.services-section .section-header { max-width: 78rem; margin: 0 0 3.5rem; text-align: left; }
+.services-section .services-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.appointment-cta-section .cta-description { max-width: 58rem; color: rgba(255,255,255,.76); font-size: 1.5rem; line-height: 1.7; }
+.contact-section .section-header { max-width: 76rem; margin: 0 0 3.5rem; text-align: left; }
+.contact-section .contact-details-panel { align-self: start; }
+.contact-section .contact-card { min-height: 0; }
+.contact-section .contact-form-panel > .section-sub { margin-bottom: 2rem; }
+@media (max-width: 900px) {
+  .home-directory-layout, .home-knowledge-layout { align-items: flex-start; flex-direction: column; gap: 2.4rem; }
+  .services-section .services-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 768px) {
+  .quick-access-grid { grid-template-columns: 1fr; }
+  .quick-access-section { margin-top: -1.6rem; }
+  .quick-access-grid .qa-card { min-height: 0; padding: 2rem; }
+  .services-section .services-grid { grid-template-columns: 1fr; }
+  .home-directory-layout .btn, .home-knowledge-layout .btn { width: 100%; }
+}
