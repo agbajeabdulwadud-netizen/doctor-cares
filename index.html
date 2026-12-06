@@ -4,13 +4,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Explore the Doctor Cares Hospital website demonstration, including clinical specialties, clinician directory, patient guidance, international care information and appointment request prototype." name="description"/>
+<meta content="Find clinicians, explore clinical departments and access appointment and patient information from Doctor Cares Hospital." name="description"/>
 <meta content="#0b192c" name="theme-color"/>
-<title>Doctor Cares Hospital | Healthcare Website Demonstration</title>
+<title>Doctor Cares Hospital | Find Care &amp; Clinical Services</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
-<link href="style.css" rel="stylesheet"/><link href="doctor-cares-header-refresh-v3.css" rel="stylesheet"/><meta content="website" property="og:type"/><meta content="Doctor Cares Hospital | Website Demonstration" property="og:title"/><meta content="A multi-page hospital website demonstration with patient information and interactive front-end prototypes." property="og:description"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b192c'/%3E%3Cpath d='M27 12h10v15h15v10H37v15H27V37H12V27h15z' fill='%23ccfbf1'/%3E%3C/svg%3E" rel="icon"/>
+<link href="style.css" rel="stylesheet"/><link href="doctor-cares-header-refresh-v3.css" rel="stylesheet"/>
+<link href="doctor-cares-hybrid-v1.css" rel="stylesheet"/><link href="doctor-cares-home-v2.css" rel="stylesheet"/><meta content="website" property="og:type"/><meta content="Doctor Cares Hospital | Website Demonstration" property="og:title"/><meta content="A multi-page hospital website demonstration with patient information and interactive front-end prototypes." property="og:description"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b192c'/%3E%3Cpath d='M27 12h10v15h15v10H37v15H27V37H12V27h15z' fill='%23ccfbf1'/%3E%3C/svg%3E" rel="icon"/>
 <script src="https://unpkg.com/lucide@latest" defer></script>
 <script defer>
   document.addEventListener("DOMContentLoaded", () => {
@@ -42,11 +43,11 @@
 <div class="info-bar-left">
 <span class="info-item emergency-badge">
 <svg class="info-icon" fill="currentColor" viewbox="0 0 24 24"><path d="M19 10.5V6a2 2 0 00-2-2H7a2 2 0 00-2 2v4.5C3.34 11.18 2 13.06 2 15.5 2 18.54 4.46 21 7.5 21h9c3.04 0 5.5-2.46 5.5-5.5 0-2.44-1.34-4.32-3-5zM13 15h3v2h-3v3h-2v-3H8v-2h3v-3h2v3z"></path></svg>
-<strong>Emergency Care:</strong> Dial local emergency services for acute crises • Clinical Desk: +1 (800) 555-CARE
+<strong>Emergency Care:</strong> For acute crises, contact your local emergency service
         </span>
 <span class="info-item hours-badge">
 <svg class="info-icon" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"></path></svg>
-          Outpatient Clinic: Mon – Sat: 8:00 AM – 8:00 PM
+          Clinic hours: to be confirmed
         </span>
 </div>
 <div class="info-bar-right">
@@ -69,608 +70,125 @@
 <section class="hero-section" id="home">
   <div class="container hero-container">
     <div class="hero-content">
-      <div class="hero-eyebrow">
-        <span class="eyebrow-dot"></span>
-        Premier Medical Facility • International Standards
-      </div>
-
-      <h1 class="hero-title">
-        Healthcare excellence. <br/>
-        <span class="hero-accent">A more personal experience.</span>
-      </h1>
-
-      <p class="hero-lead">
-        Doctor Cares combines advanced clinical science with compassionate,
-        dignified care. From round-the-clock emergency triage to
-        multidisciplinary consultations, your recovery is our priority.
-      </p>
-
+      <div class="hero-eyebrow"><span class="eyebrow-dot"></span>DOCTOR CARES HOSPITAL</div>
+      <h1 class="hero-title">Find the care you need.<br/><span class="hero-accent">Start with the right information.</span></h1>
+      <p class="hero-lead">Explore clinical departments, find a doctor and understand the next steps in accessing care.</p>
       <div class="hero-cta-group">
-        <button class="btn btn-teal btn-lg open-booking-modal" type="button">
-          Request an Appointment
-        </button>
-        <a class="btn btn-outline btn-lg" href="#services">
-          Explore Our Services
-        </a>
+        <a class="btn btn-teal btn-lg" href="doctors.html">Find a Doctor</a>
+        <a class="btn btn-outline btn-lg" href="services.html">Explore Departments</a>
       </div>
-
       <div class="hero-trust-bar">
-        <div class="trust-pill">
-          <span class="trust-icon">•</span>
-          <div>
-            <strong>24/7 Clinical Care</strong>
-            <span>Emergency Triage</span>
-          </div>
-        </div>
-
-        <div class="trust-pill">
-          <span class="trust-icon">•</span>
-          <div>
-            <strong>Board-Certified</strong>
-            <span>Consultants</span>
-          </div>
-        </div>
-
-        <div class="trust-pill">
-          <span class="trust-icon">•</span>
-          <div>
-            <strong>Patient-Centred</strong>
-            <span>Health Pathways</span>
-          </div>
-        </div>
+        <div class="trust-pill"><span class="trust-icon">01</span><div><strong>Find a specialist</strong><span>Browse the clinician directory</span></div></div>
+        <div class="trust-pill"><span class="trust-icon">02</span><div><strong>Explore care</strong><span>Understand available departments</span></div></div>
+        <div class="trust-pill"><span class="trust-icon">03</span><div><strong>Plan a visit</strong><span>See appointment information</span></div></div>
       </div>
     </div>
   </div>
 </section>
 <!-- SECTION 4: QUICK-ACCESS -->
-<section class="quick-access-section">
-<div class="container">
-<div class="quick-access-grid">
-  <a class="qa-card" href="#doctors">
-    <div class="qa-icon"><i data-lucide="user-round-search"></i></div>
-    <h2 class="qa-title">Find a Doctor</h2>
-    <p class="qa-desc">Consultant specialists roster.</p>
-    <span class="qa-link">Explore Faculty →</span>
-  </a>
-
-  <a class="qa-card" href="#services">
-    <div class="qa-icon"><i data-lucide="hospital"></i></div>
-    <h2 class="qa-title">Our Services</h2>
-    <p class="qa-desc">Full clinical disciplines.</p>
-    <span class="qa-link">View Specialties →</span>
-  </a>
-
-  <button class="qa-card qa-card-btn open-booking-modal" type="button">
-    <div class="qa-icon"><i data-lucide="calendar-days"></i></div>
-    <h2 class="qa-title">Appointments</h2>
-    <p class="qa-desc">Schedule appointments.</p>
-    <span class="qa-link">Book Now →</span>
-  </button>
-
-  <a class="qa-card" href="#international">
-    <div class="qa-icon"><i data-lucide="plane"></i></div>
-    <h2 class="qa-title">International</h2>
-    <p class="qa-desc">Medical travel support.</p>
-    <span class="qa-link">Patient Journey →</span>
-  </a>
-
-  <a class="qa-card" href="#contact">
-    <div class="qa-icon"><i data-lucide="map-pin"></i></div>
-    <h2 class="qa-title">Find Us</h2>
-    <p class="qa-desc">Campus maps and parking.</p>
-    <span class="qa-link">Directions →</span>
-  </a>
-
-  <a class="qa-card" href="#patient-info">
-    <div class="qa-icon"><i data-lucide="clipboard-list"></i></div>
-    <h2 class="qa-title">Patient Guide</h2>
-    <p class="qa-desc">Checklists and visit policies.</p>
-    <span class="qa-link">Read Information →</span>
-  </a>
-</div>
-<!--
-<a class="qa-card" href="#doctors"><h2> <div class="qa-icon"><i data-lucide="user-round-search"></i></div>Find a Doctor</h2><p class="qa-desc">Consultant specialists roster.</p><span class="qa-link">Explore Faculty →</span></a>
-<a class="qa-card" href="#services"><div class="qa-icon">🏥</div><h2 class="qa-title">Our Services</h2><p class="qa-desc">Full clinical disciplines.</p><span class="qa-link">View Specialties →</span></a>
-<button class="qa-card qa-card-btn open-booking-modal" type="button"><div class="qa-icon">📅</div><h2 class="qa-title">Appointments</h2><p class="qa-desc">Schedule appointments.</p><span class="qa-link">Book Now →</span></button>
-<a class="qa-card" href="#international"><div class="qa-icon">✈️</div><h2 class="qa-title">International</h2><p class="qa-desc">Medical travel support.</p><span class="qa-link">Patient Journey →</span></a>
-<a class="qa-card" href="#contact"><div class="qa-icon">📍</div><h2 class="qa-title">Find Us</h2><p class="qa-desc">Campus maps and parking.</p><span class="qa-link">Directions →</span></a>
-<a class="qa-card" href="#patient-info"><div class="qa-icon">📋</div><h2 class="qa-title">Patient Guide</h2><p class="qa-desc">Checklists and visit policies.</p><span class="qa-link">Read Information →</span></a>
-  -->
-</div>
-</div>
+<section class="quick-access-section" aria-label="Common patient actions">
+  <div class="container">
+    <div class="quick-access-grid">
+      <a class="qa-card" href="doctors.html"><div class="qa-icon"><i data-lucide="user-round-search"></i></div><h2 class="qa-title">Find a Doctor</h2><p class="qa-desc">Search by clinician or specialty.</p><span class="qa-link">Browse clinicians →</span></a>
+      <a class="qa-card" href="services.html"><div class="qa-icon"><i data-lucide="stethoscope"></i></div><h2 class="qa-title">Departments &amp; Specialties</h2><p class="qa-desc">Explore clinical areas of care.</p><span class="qa-link">View departments →</span></a>
+      <a class="qa-card" href="appointment.html"><div class="qa-icon"><i data-lucide="calendar-days"></i></div><h2 class="qa-title">Appointments</h2><p class="qa-desc">Find out how to request a consultation.</p><span class="qa-link">Appointment information →</span></a>
+    </div>
+  </div>
 </section>
 <!-- SECTION 5: INTRO -->
-<section class="intro-section section-padding" id="about">
-<div class="container intro-container">
-<div class="intro-media">
-<img alt="Clinical Suites" class="intro-image" height="380" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,&lt;svg xmlns=\'http://www.w3.org/2000/svg\' width=\'540\' height=\'380\' viewBox=\'0 0 540 380\' fill=\'%23f1f5f9\'&gt;&lt;rect width=\'540\' height=\'380\' fill=\'%23f1f5f9\'/&gt;&lt;text x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'18\' fill=\'%230b192c\'&gt;Clinical Facility Suites&lt;/text&gt;&lt;/svg&gt;';" src="assets/images/clinical-facility-suites.jpg" width="540"/>
-<div class="experience-badge"><span class="exp-title">Excellence in Practice</span><span class="exp-sub">Demonstration Institution</span></div>
-</div>
-<div class="intro-content">
-<div class="section-tag">About Our Facility</div>
-<h2 class="section-heading">Setting national benchmarks for clinical integrity.</h2>
-<p class="section-lead">Doctor Cares unifies outpatient clinics, diagnostic laboratories, surgical theaters, and recovery suites.</p>
-<div class="values-stack">
-<div class="value-item"><div class="value-icon">✓</div><div class="value-text"><h3 class="value-title">Patient-Centred Care</h3><p>Individualized treatment paths built around patient lifestyle and medical history.</p></div></div>
-<div class="value-item"><div class="value-icon">✓</div><div class="value-text"><h3 class="value-title">Clinical Excellence</h3><p>Standardized diagnostic verifications and strict patient safety benchmarks.</p></div></div>
-<div class="value-item"><div class="value-icon">✓</div><div class="value-text"><h3 class="value-title">Innovation &amp; Accessibility</h3><p>Modern diagnostic imaging, telemetry, and synchronized electronic health charts.</p></div></div>
-</div>
-</div>
-</div>
-</section>
+
 <!-- SECTION 6: SERVICES -->
 <section class="services-section section-padding bg-light" id="services">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Clinical Departments</div>
-<h2 class="section-heading">Services &amp; Medical Specialties</h2>
-<p class="section-sub">Comprehensive clinical programs staffed by qualified consulting faculty</p>
-</div>
-<div class="services-grid">
-<article class="service-card"><h3 class="service-name">Internal Medicine</h3><p class="service-desc">Primary diagnostic evaluations and chronic disease prevention.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-<article class="service-card"><h3 class="service-name">Laparoscopic Surgery</h3><p class="service-desc">Minimally invasive operations and specialized post-op rehabilitation.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-<article class="service-card"><h3 class="service-name">Paediatrics</h3><p class="service-desc">Infant wellness clinics, immunizations, and developmental tracking.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-<article class="service-card"><h3 class="service-name">Obstetrics &amp; Gynaecology</h3><p class="service-desc">Antenatal care, labor suites, and comprehensive women's healthcare.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-<article class="service-card"><h3 class="service-name">Pathology &amp; Diagnostics</h3><p class="service-desc">Automated biochemistry labs, CT imaging, ultrasound, and rapid results.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-<article class="service-card"><h3 class="service-name">Specialist Care</h3><p class="service-desc">Targeted clinics for Cardiology, Orthopaedics, and Oncology screenings.</p><a class="service-action" href="#contact">Inquire Department →</a></article>
-</div>
-</div>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Clinical care</div>
+      <h2 class="section-heading">Departments &amp; Specialties</h2>
+      <p class="section-sub">Explore the clinical areas represented in this website demonstration. Confirm current services and availability directly with the hospital before making care decisions.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card"><h3 class="service-name">Internal Medicine</h3><p class="service-desc">Adult medical assessment, diagnosis and ongoing care.</p><a class="service-action" href="services.html">Explore department →</a></article>
+      <article class="service-card"><h3 class="service-name">General &amp; Specialist Surgery</h3><p class="service-desc">Surgical specialties, assessment and perioperative care.</p><a class="service-action" href="services.html">Explore department →</a></article>
+      <article class="service-card"><h3 class="service-name">Paediatrics &amp; Child Health</h3><p class="service-desc">Medical care for infants, children and adolescents.</p><a class="service-action" href="services.html">Explore department →</a></article>
+      <article class="service-card"><h3 class="service-name">Obstetrics &amp; Gynaecology</h3><p class="service-desc">Women's health, pregnancy and reproductive care.</p><a class="service-action" href="services.html">Explore department →</a></article>
+      <article class="service-card"><h3 class="service-name">Pathology &amp; Diagnostics</h3><p class="service-desc">Laboratory and diagnostic services relevant to clinical assessment.</p><a class="service-action" href="services.html">Explore department →</a></article>
+      <article class="service-card"><h3 class="service-name">Other Specialist Clinics</h3><p class="service-desc">Explore the full directory for additional clinical areas.</p><a class="service-action" href="services.html">View all specialties →</a></article>
+    </div>
+  </div>
 </section>
 <!-- SECTION 7: DOCTORS -->
-<section class="doctors-section section-padding" id="doctors">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Clinical Faculty</div>
-<h2 class="section-heading">Meet Our Senior Physicians</h2>
-<p class="section-sub">Experienced clinicians dedicated to research-backed patient recovery</p>
-</div>
-<div class="doctors-grid">
-<article class="doctor-card">
-<div class="doctor-media"><img alt="Dr. Agbaje" height="340" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,&lt;svg xmlns=\'http://www.w3.org/2000/svg\' width=\'340\' height=\'340\' viewBox=\'0 0 340 340\' fill=\'%23f1f5f9\'&gt;&lt;rect width=\'340\' height=\'340\' fill=\'%23f1f5f9\'/&gt;&lt;circle cx=\'170\' cy=\'130\' r=\'60\' fill=\'%230f766e\'/&gt;&lt;path d=\'M90 280c0-50 40-80 80-80s80 30 80 80\' fill=\'%230b192c\'/&gt;&lt;text x=\'50%25\' y=\'92%25\' text-anchor=\'middle\' fill=\'%230b192c\' font-family=\'sans-serif\' font-weight=\'bold\' font-size=\'16\'&gt;Dr. Agbaje Abdulwadud&lt;/text&gt;&lt;/svg&gt;';" src="assets/images/Abdulwadud.jpg" width="340"/></div>
-<div class="doctor-body">
-<span class="doctor-dept">Internal Medicine</span>
-<h3 class="doctor-name">Dr. Agbaje Abdulwadud</h3>
-<p class="doctor-title">Chief Medical Officer • MBBS, FWACP</p>
-<p class="doctor-bio">Specializing in chronic cardiometabolic prevention, diagnostics, and clinical governance.</p>
-<div class="doctor-card-actions"><button class="btn btn-teal btn-sm open-booking-modal" data-preferred-doctor="Dr. Agbaje Abdulwadud" type="button">Request Appointment</button></div>
-</div>
-</article>
-<article class="doctor-card">
-<div class="doctor-media"><img alt="Dr. Habeeb" height="340" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,&lt;svg xmlns=\'http://www.w3.org/2000/svg\' width=\'340\' height=\'340\' viewBox=\'0 0 340 340\' fill=\'%23f1f5f9\'&gt;&lt;rect width=\'340\' height=\'340\' fill=\'%23f1f5f9\'/&gt;&lt;circle cx=\'170\' cy=\'130\' r=\'60\' fill=\'%230f766e\'/&gt;&lt;path d=\'M90 280c0-50 40-80 80-80s80 30 80 80\' fill=\'%230b192c\'/&gt;&lt;text x=\'50%25\' y=\'92%25\' text-anchor=\'middle\' fill=\'%230b192c\' font-family=\'sans-serif\' font-weight=\'bold\' font-size=\'16\'&gt;Dr. Habeeb Maryamuhu&lt;/text&gt;&lt;/svg&gt;';" src="assets/images/Habeeb.jpg" width="340"/></div>
-<div class="doctor-body">
-<span class="doctor-dept">Paediatrics</span>
-<h3 class="doctor-name">Dr. Habeeb Issa O</h3>
-<p class="doctor-title">Consultant Paediatrician • MD, FAAP</p>
-<p class="doctor-bio">Over 14 years of clinical experience in neonatal intensive care and child wellness tracking.</p>
-<div class="doctor-card-actions"><button class="btn btn-teal btn-sm open-booking-modal" data-preferred-doctor="Dr. Habeeb Maryamuhu" type="button">Request Appointment</button></div>
-</div>
-</article>
-<article class="doctor-card">
-<div class="doctor-media"><img alt="Dr. Alao" height="340" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,&lt;svg xmlns=\'http://www.w3.org/2000/svg\' width=\'340\' height=\'340\' viewBox=\'0 0 340 340\' fill=\'%23f1f5f9\'&gt;&lt;rect width=\'340\' height=\'340\' fill=\'%23f1f5f9\'/&gt;&lt;circle cx=\'170\' cy=\'130\' r=\'60\' fill=\'%230f766e\'/&gt;&lt;path d=\'M90 280c0-50 40-80 80-80s80 30 80 80\' fill=\'%230b192c\'/&gt;&lt;text x=\'50%25\' y=\'92%25\' text-anchor=\'middle\' fill=\'%230b192c\' font-family=\'sans-serif\' font-weight=\'bold\' font-size=\'16\'&gt;Dr. Alao Oko Chicken&lt;/text&gt;&lt;/svg&gt;';" src="assets/images/Ibrahim.jpg" width="340"/></div>
-<div class="doctor-body">
-<span class="doctor-dept">Trauma &amp; Emergency</span>
-<h3 class="doctor-name">Dr. Alao Ibraheem A</h3>
-<p class="doctor-title">Director of Emergency Services • MBBS, FACEP</p>
-<p class="doctor-bio">Specialist in acute trauma triage protocols and rapid resuscitation systems.</p>
-<div class="doctor-card-actions"><button class="btn btn-teal btn-sm open-booking-modal" data-preferred-doctor="Dr. Alao Oko Chicken" type="button">Request Appointment</button></div>
-</div>
-</article>
-</div>
-</div>
+<section class="home-directory-section section-padding" id="doctors">
+  <div class="container home-directory-layout">
+    <div><div class="section-tag">Clinician directory</div><h2 class="section-heading">Looking for a particular specialist?</h2><p class="section-sub">Use the clinician directory to browse by name or area of practice. Profile information and credentials should be confirmed before publication.</p></div>
+    <a class="btn btn-teal btn-lg" href="doctors.html">Find a Doctor <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 
 <!-- SECTION 8: CLINICAL STANDARDS -->
-<section class="clinical-standards-section" id="why-us">
-  <div class="container">
 
-    <div class="clinical-standards-intro">
-      <div class="clinical-standards-heading">
-        <span class="section-tag">Clinical Standards</span>
-        <h2>Clinical excellence begins with how we work together.</h2>
-      </div>
-
-      <div class="clinical-standards-lead">
-        <p>
-          Demonstrating clinical rigor, institutional accountability,
-          and compassion through coordinated care and a commitment
-          to patient dignity.
-        </p>
-      </div>
-    </div>
-
-    <div class="clinical-standards-feature">
-      <img
-        src="assets/images/clinical-team-review.jpg"
-        alt="A multidisciplinary clinical team reviewing a patient case together"
-        loading="lazy"
-      />
-
-      <div class="clinical-feature-caption">
-        <span>OUR APPROACH</span>
-        <p>Collaborative thinking. Considered decisions. Patient-centred care.</p>
-      </div>
-    </div>
-
-    <div class="clinical-commitments">
-      <div class="clinical-commitment">
-        <span class="commitment-number">01</span>
-        <div>
-          <h3>Multidisciplinary Care</h3>
-          <p>Complex cases receive multi-physician reviews across medicine, pathology, and surgery.</p>
-        </div>
-      </div>
-
-      <div class="clinical-commitment">
-        <span class="commitment-number">02</span>
-        <div>
-          <h3>Clinical Quality</h3>
-          <p>Continuous internal clinical audits and evidence-informed treatment pathways.</p>
-        </div>
-      </div>
-
-      <div class="clinical-commitment">
-        <span class="commitment-number">03</span>
-        <div>
-          <h3>Modern Diagnostic Technology</h3>
-          <p>High-resolution radiological imaging and on-site automated lab analyzers.</p>
-        </div>
-      </div>
-
-      <div class="clinical-commitment">
-        <span class="commitment-number">04</span>
-        <div>
-          <h3>Dignified Patient Experience</h3>
-          <p>Clear communication, calm inpatient suites, and attentive nursing support.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="clinical-standards-closing">
-      <p>Every clinical decision should reflect sound judgement, accountability, and respect for the patient.</p>
-    </div>
-
-  </div>
-</section>
 
 
 <!-- SECTION 9: INFRASTRUCTURE -->
-<section class="infrastructure-section" id="facilities">
-  <div class="container">
 
-    <div class="infrastructure-intro">
-      <div class="infrastructure-heading">
-        <span class="section-tag">Infrastructure</span>
-        <h2>Designed for precision, hygiene, and patient recovery.</h2>
-      </div>
-
-      <div class="infrastructure-lead">
-        <p>
-          An integrated healthcare environment supported by
-          specialised clinical spaces, diagnostic capabilities,
-          critical care monitoring, and emergency response.
-        </p>
-      </div>
-    </div>
-
-    <div class="infrastructure-feature">
-      <img
-        src="assets/images/advanced-critical-care-fleet.jpg"
-        alt="Doctor Cares advanced critical care ambulance fleet"
-        loading="lazy"
-      />
-
-      <div class="infrastructure-caption">
-        <span>EMERGENCY RESPONSE</span>
-        <h3>24/7 Rapid Ambulance Fleet</h3>
-        <p>Mobile intensive care with onboard defibrillators.</p>
-      </div>
-    </div>
-
-    <div class="infrastructure-capabilities">
-
-      <div class="infrastructure-item">
-        <span class="infrastructure-number">01</span>
-        <div>
-          <h3>HEPA-Filtered Surgical Theaters</h3>
-          <p>Sterile operative airflow environments.</p>
-        </div>
-      </div>
-
-      <div class="infrastructure-item">
-        <span class="infrastructure-number">02</span>
-        <div>
-          <h3>On-Site Pathology Labs</h3>
-          <p>Rapid-turnaround automated processing.</p>
-        </div>
-      </div>
-
-      <div class="infrastructure-item">
-        <span class="infrastructure-number">03</span>
-        <div>
-          <h3>Advanced Intensive Care (ICU)</h3>
-          <p>Continuous telemetry vital monitoring.</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
 
 
 <!-- SECTION 10: INTERNATIONAL -->
-<section class="international-section section-padding bg-light" id="international">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-tag">Global Healthcare</div>
-      <h2 class="section-heading">Exceptional care, wherever your journey begins.</h2>
-      <p class="section-sub">A considered, coordinated pathway for patients exploring specialist medical care away from home.</p>
-    </div>
 
-    <div class="international-feature">
-      <div class="international-feature-media">
-        <img
-          src="assets/images/international-patient-direction.jpg"
-          alt="An international patient coordinator assisting a patient"
-          loading="lazy"
-          decoding="async"
-        />
-        <span class="international-image-caption">PERSONALISED PATIENT GUIDANCE</span>
-      </div>
-
-      <div class="international-feature-content">
-        <span class="international-kicker">YOUR CARE JOURNEY</span>
-        <h3>Clear guidance at every stage of care.</h3>
-        <p>Beginning treatment in a new place can raise important questions. Our international care pathway is designed to help patients make an enquiry, share relevant medical information and understand the next steps in arranging an evaluation.</p>
-
-        <a class="international-enquiry-link btn btn-teal btn-lg" href="#contact">
-          Enquire About International Care
-          <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-        </a>
-
-        <div class="international-travel-illustration" aria-hidden="true">
-          <svg viewBox="0 0 440 118" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18 82 C78 18 132 18 190 66 S300 112 366 42"
-              fill="none" stroke="#9bc9c1" stroke-width="2"
-              stroke-dasharray="5 8" stroke-linecap="round"/>
-
-            <circle cx="20" cy="82" r="7" fill="#e7f3f0"
-              stroke="#0f766e" stroke-width="2"/>
-            <circle cx="366" cy="42" r="7" fill="#e7f3f0"
-              stroke="#0f766e" stroke-width="2"/>
-
-            <g transform="translate(165 38)" fill="none"
-              stroke="#0f766e" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 17 43 3c4-1 7 2 4 5L33 22l-2 19-6 3-4-17-12 4-5 7-4-1 3-11-5-5z"/>
-            </g>
-
-            <g transform="translate(370 8)" fill="none"
-              stroke="#b18d55" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 28h42V8H4zM0 28h50M16 8V2h18v6M20 28V17h10v11"/>
-              <path d="M25 11v8M21 15h8"/>
-            </g>
-
-            <g transform="translate(8 8)" fill="none"
-              stroke="#b18d55" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 3c-8 0-14 6-14 14 0 10 14 23 14 23s14-13 14-23c0-8-6-14-14-14z"/>
-              <path d="M18 10v14M11 17h14"/>
-            </g>
-          </svg>
-        </div>
-      </div>
-    </div>
-
-    <div class="intl-pathway-grid">
-      <article class="pathway-step" data-step="01">
-        <div class="step-badge">01</div>
-        <div class="step-icon" aria-hidden="true">
-          <i data-lucide="message-circle"></i>
-        </div>
-        <h3 class="step-title">Inquiry</h3>
-        <p class="step-desc">Share your care needs and relevant medical records for an initial enquiry.</p>
-      </article>
-
-      <article class="pathway-step" data-step="02">
-        <div class="step-badge">02</div>
-        <div class="step-icon" aria-hidden="true">
-          <i data-lucide="calendar-days"></i>
-        </div>
-        <h3 class="step-title">Planning</h3>
-        <p class="step-desc">Discuss possible evaluation steps and a proposed consultation schedule.</p>
-      </article>
-
-      <article class="pathway-step" data-step="03">
-        <div class="step-badge">03</div>
-        <div class="step-icon" aria-hidden="true">
-          <i data-lucide="hospital"></i>
-        </div>
-        <h3 class="step-title">Arrival</h3>
-        <p class="step-desc">Continue with the agreed appointments and clinical assessments.</p>
-      </article>
-
-      <article class="pathway-step" data-step="04">
-        <div class="step-badge">04</div>
-        <div class="step-icon" aria-hidden="true">
-          <i data-lucide="clipboard-check"></i>
-        </div>
-        <h3 class="step-title">Follow-up</h3>
-        <p class="step-desc">Receive relevant clinical information and guidance on appropriate next steps.</p>
-      </article>
-    </div>
-  </div>
-</section>
  r
 <!-- SECTION 11: FAQS -->
-<section class="patient-info-section section-padding" id="patient-info">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Patient Guidance</div>
-<h2 class="section-heading">Helpful Information For Your Visit</h2>
-<p class="section-sub">Clear guidance to prepare for a seamless hospital experience</p>
-</div>
-<div class="faq-accordion-container">
-<div class="faq-item">
-<button aria-controls="faq-ans-1" aria-expanded="false" class="faq-trigger" type="button"><span>What should I bring to my first appointment?</span><span class="faq-icon">+</span></button>
-<div class="faq-content" hidden="" id="faq-ans-1"><p>Please bring a valid photo ID, previous diagnostic records, current medication list, and insurance cards.</p></div>
-</div>
-<div class="faq-item">
-<button aria-controls="faq-ans-2" aria-expanded="false" class="faq-trigger" type="button"><span>How does emergency triage work?</span><span class="faq-icon">+</span></button>
-<div class="faq-content" hidden="" id="faq-ans-2"><p>We use an international clinical triage system prioritizing acute life-threatening emergencies immediately.</p></div>
-</div>
-<div class="faq-item">
-<button aria-controls="faq-ans-3" aria-expanded="false" class="faq-trigger" type="button"><span>What are the inpatient visiting hours?</span><span class="faq-icon">+</span></button>
-<div class="faq-content" hidden="" id="faq-ans-3"><p>General inpatient visiting hours are 10:00 AM – 1:00 PM and 4:00 PM – 7:00 PM daily.</p></div>
-</div>
-</div>
-</div>
-</section>
+
 <!-- SECTION 12: KNOWLEDGE -->
 <section class="knowledge-section section-padding bg-light" id="knowledge">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Education</div>
-<h2 class="section-heading">The Neighbourhood Pulse: Health Knowledge</h2>
-</div>
-<div class="knowledge-grid">
-<article class="article-card"><div class="article-body"><time class="article-date">Feb 14, 2026 • 5 min</time><h3 class="article-title">Early Detection in Modern Oncology</h3><p class="article-excerpt">Routine screening intervals and genetic risk indicators.</p><a class="article-link" href="#contact">Read Overview →</a></div></article>
-<article class="article-card"><div class="article-body"><time class="article-date">Mar 01, 2026 • 4 min</time><h3 class="article-title">Hypertension &amp; Arterial Health</h3><p class="article-excerpt">Nutritional guidelines and cardiovascular wellness metrics.</p><a class="article-link" href="#contact">Read Overview →</a></div></article>
-<article class="article-card"><div class="article-body"><time class="article-date">Mar 18, 2026 • 6 min</time><h3 class="article-title">Seasonal Illnesses in Children</h3><p class="article-excerpt">Pediatric viral care protocols and emergency warning signs.</p><a class="article-link" href="#contact">Read Overview →</a></div></article>
-</div>
-</div>
+  <div class="container home-knowledge-layout">
+    <div><div class="section-tag">Health information</div><h2 class="section-heading">Understand your health.</h2><p class="section-sub">Explore clear, evidence-informed information about health conditions, investigations and treatment. Educational content is not a substitute for individual medical advice.</p></div>
+    <a class="btn btn-outline btn-lg" href="knowledge.html">Visit the Health Library <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 <!-- SECTION 13: TESTIMONIALS -->
-<section class="testimonials-section section-padding" id="testimonials">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Testimonials</div>
-<h2 class="section-heading">What Our Patients Say</h2>
-</div>
-<div class="testimonials-grid">
-<article class="testimonial-card">
-<div class="testimonial-rating">★★★★★</div>
-<blockquote class="testimonial-quote">“The surgical and nursing team acted with speed and composure during my recovery.”</blockquote>
-<div class="testimonial-author"><div class="author-avatar-fallback">HO</div><div class="author-info"><cite class="author-name">Hawaw Ogunlade</cite><span class="author-meta">Inpatient Care</span></div></div>
-</article>
-<article class="testimonial-card">
-<div class="testimonial-rating">★★★★★</div>
-<blockquote class="testimonial-quote">“Dr. Habeeb took the time to explain my child's asthma care with reassuring clarity.”</blockquote>
-<div class="testimonial-author"><div class="author-avatar-fallback">MS</div><div class="author-info"><cite class="author-name">Marcus Sterling</cite><span class="author-meta">Paediatrics</span></div></div>
-</article>
-<article class="testimonial-card">
-<div class="testimonial-rating">★★★★★</div>
-<blockquote class="testimonial-quote">“Prompt diagnostic lab turnarounds and very courteous administrative staff.”</blockquote>
-<div class="testimonial-author"><div class="author-avatar-fallback">AB</div><div class="author-info"><cite class="author-name">Aisha Bello</cite><span class="author-meta">Diagnostics</span></div></div>
-</article>
-</div>
-</div>
-</section>
+
 <!-- SECTION 14: CTA -->
 <section class="appointment-cta-section bg-midnight">
-<div class="container cta-container">
-<div>
-<span class="cta-badge">Ready for Consultation?</span>
-<h2 class="cta-title">Begin your personalized healthcare journey today.</h2>
-</div>
-<button class="btn btn-teal btn-lg open-booking-modal" type="button">Request an Appointment Now</button>
-</div>
+  <div class="container cta-container">
+    <div><span class="cta-badge">Appointments</span><h2 class="cta-title">Ready to take the next step?</h2><p class="cta-description">Review appointment information and find out how to request a consultation.</p></div>
+    <a class="btn btn-teal btn-lg" href="appointment.html">Appointment Information</a>
+  </div>
 </section>
 <!-- SECTION 15: CONTACT -->
 <section class="contact-section section-padding" id="contact">
-<div class="container">
-<div class="section-header text-center">
-<div class="section-tag">Reach Us</div>
-<h2 class="section-heading">Contact &amp; Campus Directions</h2>
-</div>
-<div class="contact-layout">
-<div class="contact-details-panel">
-<div class="contact-card">
-<h3 class="contact-card-title">Hospital Campus</h3>
-<p><strong>Address:</strong> 100 Hospital Way, Medical District, Suite 400</p>
-<p><strong>Emergency:</strong> Gate 2 • 24-Hour Ambulance Ramp</p>
-<p><strong>Desk:</strong> +2349042407509 • info@doctorcares.example</p>
-</div>
-<div class="contact-card">
-<h3 class="contact-card-title">Operating Schedules</h3>
-<p><strong>Emergency:</strong> Open 24/7 • 365 Days</p>
-<p><strong>Outpatient:</strong> Mon – Sat: 8:00 AM – 8:00 PM</p>
-</div>
-</div>
-<div class="contact-form-panel">
-<div aria-live="polite" class="form-feedback" id="contact-feedback" role="status"></div>
-<form class="styled-form" data-demo-form="true" id="general-contact-form" novalidate="">
-<div class="form-group">
-<label class="form-label" for="contact-name">Full Name <span class="required">*</span></label>
-<input class="form-control" id="contact-name" name="name" placeholder="e.g., Sarah Johnson" required="" type="text"/>
-</div>
-<div class="form-row">
-<div class="form-group">
-<label class="form-label" for="contact-email">Email <span class="required">*</span></label>
-<input autocomplete="email" class="form-control" id="contact-email" name="email" placeholder="xyz@gmail.com" required="" type="email"/>
-</div>
-<div class="form-group">
-<label class="form-label" for="contact-phone">Phone <span class="required">*</span></label>
-<input autocomplete="tel" class="form-control" id="contact-phone" name="phone" placeholder="+2349042407509" required="" type="tel"/>
-</div>
-</div>
-<div class="form-group">
-<label class="form-label" for="contact-message">Message Details <span class="required">*</span></label>
-<textarea class="form-control" id="contact-message" name="message" placeholder="How can we assist you?" required="" rows="4"></textarea>
-</div>
-<button class="btn btn-teal btn-block" id="contact-submit-btn" type="submit">Send Hospital Inquiry</button>
-</form><p aria-live="polite" class="form-status" hidden="True" role="status"></p>
-</div>
-</div>
-</div>
+  <div class="container">
+    <div class="section-header"><div class="section-tag">Contact</div><h2 class="section-heading">Contact Doctor Cares</h2><p class="section-sub">Hospital address, telephone numbers and opening hours will be displayed here once verified.</p></div>
+    <div class="contact-layout">
+      <div class="contact-details-panel"><div class="contact-card"><h3 class="contact-card-title">Contact information</h3><p>Official contact details and directions are pending confirmation for this demonstration website.</p><a class="service-action" href="contact.html">View contact and location information →</a></div></div>
+      <div class="contact-form-panel">
+        <h3>Send a general enquiry</h3>
+        <p class="section-sub">Demonstration form only. Do not submit medical records, sensitive health information or urgent requests.</p>
+        <div aria-live="polite" class="form-feedback" id="contact-feedback" role="status"></div>
+        <form class="styled-form" data-demo-form="true" id="general-contact-form">
+          <div class="form-group"><label class="form-label" for="contact-name">Full Name <span class="required">*</span></label><input class="form-control" id="contact-name" name="name" autocomplete="name" required type="text"/></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label" for="contact-email">Email <span class="required">*</span></label><input class="form-control" id="contact-email" name="email" autocomplete="email" required type="email"/></div>
+            <div class="form-group"><label class="form-label" for="contact-phone">Phone <span class="required">*</span></label><input class="form-control" id="contact-phone" name="phone" autocomplete="tel" required type="tel"/></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="contact-message">Enquiry <span class="required">*</span></label><textarea class="form-control" id="contact-message" name="message" required rows="4"></textarea></div>
+          <button class="btn btn-teal btn-block" id="contact-submit-btn" type="submit">Submit demo enquiry</button>
+        </form><p aria-live="polite" class="form-status" hidden role="status"></p>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
 <!-- SECTION 16: FOOTER -->
 <footer class="site-footer" role="contentinfo">
-<div class="container footer-container">
-<div class="footer-col brand-col">
-<a class="logo footer-logo" href="index.html#home"><span class="logo-text"><span class="logo-mark">D</span>octor <span class="logo-mark">C</span>ares<span class="brand-dot">.</span></span></a>
-<p class="footer-lead">An internationally oriented healthcare website demonstration showcasing patient information, clinical specialties and coordinated care pathways.</p>
-<p class="footer-lead"><strong>Location:</strong> Abeokuta, Ogun State, Nigeria. <span class="demo-inline">Full address and contact details require confirmation.</span></p>
-</div>
-<div class="footer-col">
-<h3 class="footer-title">Clinical Specialties</h3>
-<ul class="footer-links">
-<li><a href="services.html">General Internal Medicine</a></li>
-<li><a href="services.html">Surgery</a></li>
-<li><a href="services.html">Paediatrics &amp; Child Health</a></li>
-<li><a href="services.html">Obstetrics &amp; Gynaecology</a></li>
-<li><a href="services.html">Diagnostics</a></li>
-</ul>
-</div>
-<div class="footer-col">
-<h3 class="footer-title">Patient Resources</h3>
-<ul class="footer-links">
-<li><a href="patient-info.html">Preparing for a Visit</a></li>
-<li><a href="international.html">International Patients</a></li>
-<li><a href="emergency.html">Emergency Information</a></li>
-<li><a href="feedback.html">Patient Feedback</a></li>
-<li><a href="appointment.html">Request Appointment</a></li>
-</ul>
-</div>
-<div class="footer-col">
-<h3 class="footer-title">About &amp; Legal</h3>
-<ul class="footer-links">
-<li><a href="about.html">About the Hospital</a></li>
-<li><a href="contact.html">Contact &amp; Directions</a></li>
-<li><a href="legal.html#privacy">Privacy Notice</a></li>
-<li><a href="legal.html#terms">Terms of Use</a></li>
-<li><a href="legal.html#accessibility">Accessibility Statement</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-sub">
-<div class="container footer-sub-container">
-<p>© <span id="current-year">2026</span> Doctor Cares Hospital — demonstration project.</p>
-<p class="credit-text">Original engineering foundation by <strong>Abdulwadud</strong>. Demonstration content must be verified before publication.</p>
-</div>
-</div>
+  <div class="container footer-container">
+    <div class="footer-col brand-col">
+      <a class="logo footer-logo" href="index.html#home"><span class="logo-text"><span class="logo-mark">D</span>octor <span class="logo-mark">C</span>ares<span class="brand-dot">.</span></span></a>
+      <p class="footer-lead">Find clinical information, explore departments and access patient services.</p>
+      <p class="footer-lead">Official address and contact details will be added after verification.</p>
+    </div>
+    <div class="footer-col"><h3 class="footer-title">Find care</h3><ul class="footer-links"><li><a href="doctors.html">Find a Doctor</a></li><li><a href="services.html">Departments &amp; Specialties</a></li><li><a href="appointment.html">Appointments</a></li></ul></div>
+    <div class="footer-col"><h3 class="footer-title">Patient information</h3><ul class="footer-links"><li><a href="patient-info.html">Patient Resources</a></li><li><a href="emergency.html">Emergency Information</a></li><li><a href="knowledge.html">Health Library</a></li></ul></div>
+    <div class="footer-col"><h3 class="footer-title">Contact &amp; policies</h3><ul class="footer-links"><li><a href="contact.html">Locations &amp; Contact</a></li><li><a href="legal.html#privacy">Privacy Notice</a></li><li><a href="legal.html#terms">Terms of Use</a></li><li><a href="legal.html#accessibility">Accessibility</a></li></ul></div>
+  </div>
+  <div class="footer-sub"><div class="container footer-sub-container"><p>© <span id="current-year">2026</span> Doctor Cares Hospital — demonstration project.</p><p class="credit-text">Demonstration content must be verified before publication.</p></div></div>
 </footer>
 <!-- SIX-STEP APPOINTMENT REQUEST DEMO: no data is transmitted or stored. -->
 <dialog aria-describedby="booking-demo-note" aria-labelledby="modal-step-title" class="modal-overlay" id="booking-modal">
@@ -705,9 +223,6 @@
 <h3 class="step-heading" id="booking-doctor-heading">Step 2: Choose a clinician</h3>
 <div class="choice-grid">
 <label class="choice-tile"><input checked="" name="doctorChoice" type="radio" value="First available clinician"/><span class="tile-title">First available clinician</span></label>
-<label class="choice-tile"><input name="doctorChoice" type="radio" value="Dr. Agbaje Abdulwadud"/><span class="tile-title">Dr. Agbaje Abdulwadud <small>Illustrative profile</small></span></label>
-<label class="choice-tile"><input name="doctorChoice" type="radio" value="Dr. Habeeb Maryamuhu"/><span class="tile-title">Dr. Habeeb Issa <small>Illustrative profile</small></span></label>
-<label class="choice-tile"><input name="doctorChoice" type="radio" value="Dr. Alao Oko Chicken"/><span class="tile-title">Dr. Alao Ibraheem <small>Illustrative profile</small></span></label>
 </div>
 </section>
 <section aria-labelledby="booking-date-heading" class="booking-step" data-step-panel="3" hidden="" id="step-3">
